@@ -1,0 +1,2 @@
+C:/Users/kumar/OneDrive/Documents/Project/sushi_restaurant/sushi_restaurant/android/app/.cxx/Debug/1a1xv213/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/kumar/OneDrive/Documents/Project/sushi_restaurant/sushi_restaurant/android/app/.cxx/Debug/1a1xv213/x86_64/CMakeFiles/rebuild_cache.dir
